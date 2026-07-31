@@ -14,7 +14,7 @@ Target: ~2,800–3,200 words/chapter unless noted. Mark `[x]` when a chapter fil
 - [x] **Ch. 10 — Lessons in a Dead Language.** First training chapter, Command unlocks, costs escalate, Rube watches with complicated feelings. Emotional beat: pride at growing skill shadowed by fear of the cost.
 - [x] **Ch. 11 — The Delta Roads.** Raft/causeway travel through the flooded Delta, river-scavenger clan encounter, trade for information. Emotional beat: found-family banter starting to feel real.
 - [x] **Ch. 12 — What Oda Isn't Saying.** Juni notices inconsistencies; confrontation; Oda admits to the Choir, claims protective motive. Emotional beat: trust cracking, first real betrayal-adjacent hurt.
-- [ ] **Ch. 13 — The Bay Wreck.** Enter most dangerous stretch: dense restless plus raiders. Juni Commands a group at once for the first time, at real cost. Emotional beat: fear of her own escalating power.
+- [x] **Ch. 13 — The Bay Wreck.** Enter most dangerous stretch: dense restless plus raiders. Juni Commands a group at once for the first time, at real cost. Emotional beat: fear of her own escalating power.
 - [ ] **Ch. 14 — Sable.** Juni instinctively Binds a restless into Sable mid-chaos. Group must decide whether to destroy or keep it. Emotional beat: horror, guilt, and reluctant fascination.
 - [ ] **Ch. 15 — What It Remembers.** Sable shows memory fragments; unsettles everyone, especially Rube (his sister's death surfaces here). Emotional beat: central moral question sharpens — is this monstrous?
 - [ ] **Ch. 16 — The Choir's Outpost.** Encounter a Choir regional post; scale of the organization revealed; hint they've tracked Juni since infancy. Emotional beat: the world getting bigger and scarier than "just" the restless.

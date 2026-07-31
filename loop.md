@@ -18,8 +18,8 @@ To write the next chapter, invoke the `create-novel` skill (or say "write the ne
 - **Length:** ~25 chapters, ~2,800–3,200 words each (~70–80k words total)
 - **Genre/Tone:** YA post-apocalyptic adventure, hopeful undercurrent, real stakes
 
-Chapters 1–12 are complete. Oda's Choir membership is now known to Juni and Rube (though not the Choir's exact plans for Juni, or that they've been tracking her since infancy — that's Ch. 16-17 material). The next loop run will produce Chapter 13 (The Bay Wreck — entering the most dangerous stretch yet: dense restless plus first appearance of human raiders; Juni Commands a group at once for the first time, at real cost).
+Chapters 1–13 are complete. Juni has now Commanded multiple restless at once under real combat pressure for the first time, at real physical cost, and San Francisco is visible across the water. The next loop run will produce Chapter 14 (Sable — mid-chaos, Juni instinctively Binds a restless into a semi-aware thrall instead of just commanding it; the group must decide whether to destroy it or let it travel with them).
 
-Reminder: Oda has agreed to "no more secrets" but still hasn't told them everything the Choir knows/wants — keep that tension alive under the surface through Ch. 13+.
+Reminder: Oda has agreed to "no more secrets" but still hasn't told them everything the Choir knows/wants — keep that tension alive under the surface. Ch. 14 is a major magic-system escalation (Bind ability, first appearance of Sable) — reread magic_system.md and characters.md's Sable entry before writing.
 
 Note: `writing_style.md` now has a "Metaphor & Word Count Discipline" section — vary sensory/descriptive language between chapters (don't reuse the same signature phrase for a sensation twice) and treat 2,800–3,200 words as a floor, checking word count before finishing.
