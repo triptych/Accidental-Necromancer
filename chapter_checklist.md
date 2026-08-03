@@ -22,11 +22,11 @@ Target: ~2,800–3,200 words/chapter unless noted. Mark `[x]` when a chapter fil
 - [x] **Ch. 18 — The Truth About Running.** Oda breaks from the Choir's plan, gives Juni the real story of her mother fleeing while pregnant. Act 2 close: Juni chooses to run toward SF ahead of the Choir. Emotional beat: grief for a mother she never met, resolve hardening.
 - [x] **Ch. 19 — The Fog City.** Arrival in ruined San Francisco, eerie intactness, fog, group dynamics under pursuit pressure. Emotional beat: awe and dread on arriving somewhere that was only ever a photograph.
 - [x] **Ch. 20 — The Last Evacuation Point.** Investigate records/survivors near the old research site; confirm the program's goals and the mother's role/fate. Emotional beat: concrete grief replacing years of not-knowing.
-- [ ] **Ch. 21 — Cornered.** The Choir catches up; Castille's offer/threat made plain; Sable's role in the confrontation. Emotional beat: cornered fear, the cost of running out of road.
-- [ ] **Ch. 22 — What "M." Chose.** Full reveal of the mother's story via recording/letter/testimony. Emotional beat: understanding, not reunion — the shape of the choice ahead of her.
-- [ ] **Ch. 23 — The Bridge.** Climax begins at the Golden Gate Bridge; setpiece with fog, restless, closing Choir forces. Emotional beat: dread ramping into resolve.
-- [ ] **Ch. 24 — Unmake.** Juni's power peaks; she uses Unmake at real cost to end the threat and choose her own purpose for her power. Emotional/thematic climax. Emotional beat: choosing herself over both fear and the Choir's plan.
-- [ ] **Ch. 25 — What's Left Standing.** Aftermath; costs paid; Choir's fate left open; found family solidified; Juni's identity resolved without needing every answer. Emotional beat: peace that isn't the same as certainty — forward motion.
+- [x] **Ch. 21 — Cornered.** The Choir catches up; Castille's offer/threat made plain; Sable's role in the confrontation. Emotional beat: cornered fear, the cost of running out of road.
+- [x] **Ch. 22 — What "M." Chose.** Full reveal of the mother's story via recording/letter/testimony. Emotional beat: understanding, not reunion — the shape of the choice ahead of her.
+- [x] **Ch. 23 — The Bridge.** Climax begins at the Golden Gate Bridge; setpiece with fog, restless, closing Choir forces. Emotional beat: dread ramping into resolve.
+- [x] **Ch. 24 — Unmake.** Juni's power peaks; she uses Unmake at real cost to end the threat and choose her own purpose for her power. Emotional/thematic climax. Emotional beat: choosing herself over both fear and the Choir's plan.
+- [x] **Ch. 25 — What's Left Standing.** Aftermath; costs paid; Choir's fate left open; found family solidified; Juni's identity resolved without needing every answer. Emotional beat: peace that isn't the same as certainty — forward motion.
 
 ## Notes for the Loop
 - After finishing a chapter, check it off above and append a one-paragraph summary to `chapter_summaries.md` (create this file with the first entry if it doesn't exist yet).

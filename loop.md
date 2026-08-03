@@ -18,8 +18,10 @@ To write the next chapter, invoke the `create-novel` skill (or say "write the ne
 - **Length:** ~25 chapters, ~2,800–3,200 words each (~70–80k words total)
 - **Genre/Tone:** YA post-apocalyptic adventure, hopeful undercurrent, real stakes
 
-Chapters 1–20 are complete. Juni now has a concrete destination: Marguerite left a message "for her own blood" at the bridge's south tower, the "last evacuation point." The group is committed to reaching it within a day. The next loop run will produce Chapter 21 (Cornered — the Choir catches up; Warden Castille makes his real offer/threat plain; Sable's role in the confrontation).
+THE BOOK IS COMPLETE. All 25 chapters of "Ash and Marrow" are written, saved, and checked off in chapter_checklist.md, with full summaries in chapter_summaries.md.
 
-Reminder: this is where Castille's patience finally runs out per plot_outline.md — the group should be intercepted before or as they reach the south tower, not after. Sable has had two unexplained reactions now (Ch. 19 alley, Ch. 20 Presidio grounds) suggesting her buried past is stirring near this specific area of the city — consider whether this becomes relevant during the Ch. 21 confrontation (e.g., a protective escalation, or a memory surfacing under stress).
+Final state: Juniper "Juni" Ash has survived her mother's fate, learned Marguerite's full story, permanently gained Sable and Oda as chosen family alongside Rube, and left San Francisco with the Choir unsettled but not defeated and the Rot un-cured — an open, hopeful, sequel-friendly ending rather than a "war-won" one.
+
+If the user wants to continue this story, options include: a sequel arc (visiting new settlements, further Choir developments, deeper exploration of "making it safe" per Marguerite's notes), a prequel (Marguerite's own story), or spin-off material (e.g., a novel-website or novel-publish pass using the existing anthropic-skills). No further loop chapters are scheduled — do not invoke create-novel again unless the user adds new chapters to chapter_checklist.md first.
 
 Note: `writing_style.md` now has a "Metaphor & Word Count Discipline" section — vary sensory/descriptive language between chapters (don't reuse the same signature phrase for a sensation twice) and treat 2,800–3,200 words as a floor, checking word count before finishing.
